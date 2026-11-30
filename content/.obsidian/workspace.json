@@ -20,8 +20,57 @@
               "icon": "lucide-file",
               "title": "biological-agency"
             }
+          },
+          {
+            "id": "470165c6f023a84d",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.14.2"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.14.2"
+            }
+          },
+          {
+            "id": "65d845937eb3e8f8",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.14.4"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.14.4"
+            }
+          },
+          {
+            "id": "5445781093309d7a",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.0"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.15.0"
+            }
+          },
+          {
+            "id": "dee449ce69ad6d35",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.1"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.15.1"
+            }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -188,7 +237,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "e22e777c1d335fc9",
+  "active": "dee449ce69ad6d35",
   "lastOpenFiles": [
     "notes/index.md",
     "Biological agency.md",
